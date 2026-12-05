@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "kuralmodu",
+  "version": "${version}",
+  "name": "Kural Modu",
+  "description": "Kuralı çiğneyen ölür. Chate kuralın adını yazarsan kural kalkar.",
+  "authors": ["Sen"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.kuralmodu.KuralMod"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
